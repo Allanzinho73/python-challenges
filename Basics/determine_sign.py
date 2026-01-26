@@ -5,6 +5,7 @@ Objetivo: Praticar lógica condicional e comparação de valores numéricos
 """
 
 def determine_sign(num: int) -> str:
+    # your code here
     if num > 0:
         return "positive"
     elif num < 0:
